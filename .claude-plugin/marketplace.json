@@ -14,14 +14,45 @@
       "source": "./plugins/school-seeders",
       "description": "Database seeders for the Just Like Jesus School monorepo: bible translations, courses from SRT, and chapter quizzes from SRT.",
       "category": "school",
-      "tags": ["school", "database", "seed", "srt", "bible", "course", "quiz"]
+      "tags": [
+        "school",
+        "database",
+        "seed",
+        "srt",
+        "bible",
+        "course",
+        "quiz"
+      ]
     },
     {
       "name": "school-evaluators",
       "source": "./plugins/school-evaluators",
       "description": "Read-only auditors for the Just Like Jesus School monorepo: lint courses and chapter quizzes against their respective seed-time rulesets.",
       "category": "school",
-      "tags": ["school", "lint", "audit", "evaluate", "course", "quality"]
+      "tags": [
+        "school",
+        "lint",
+        "audit",
+        "evaluate",
+        "course",
+        "quality"
+      ]
+    },
+    {
+      "name": "ministries-images",
+      "source": "./plugins/ministries-images",
+      "description": "Prompting guide for the JLJM admin MCP image tools (generate-image / edit-image on OpenAI GPT Image 2.5): model, quality and size choices, prompt recipes, JLJ brand assets, and the JLJ sermon-thumbnail spec.",
+      "category": "ministries",
+      "tags": [
+        "ministries",
+        "image",
+        "gpt-image",
+        "thumbnail",
+        "poster",
+        "logo",
+        "prompting",
+        "mcp"
+      ]
     }
   ]
 }

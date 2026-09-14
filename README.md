@@ -47,7 +47,19 @@ _Just Like Jesus Ministries · Just Like Jesus School_
 
 ### ⛪ Ministries (사역)
 
-> 곧 추가될 예정입니다. 기여를 환영합니다!
+#### [`ministries-images`](./plugins/ministries-images) — 이미지 생성·편집 프롬프팅 가이드
+
+JLJM admin MCP의 `generate-image` / `edit-image` 도구(OpenAI GPT Image 2.5)를 잘 쓰기 위한 가이드입니다. DB를 건드리지 않으며, 도구 호출의 프롬프트와 파라미터 선택만 안내합니다.
+
+| 스킬 | 설명 |
+| :--- | :--- |
+| [`image-prompting`](./plugins/ministries-images/skills/image-prompting) | 모델(flare/sunburst)·품질·크기·포맷 선택 기준, 생성/편집 프롬프트 레시피, 한글 텍스트 렌더링, JLJ 공식 로고·설교자 사진 URL(전역 브랜드 자산), JLJ 설교 유튜브 썸네일 스펙(`jlj-thumbnails.md`), OpenAI 공식 GPT Image 2.5 프롬프팅 가이드 전문을 포함합니다 |
+
+claude.ai / ChatGPT에 스킬로 업로드하려면 zip으로 묶으세요:
+
+```shell
+scripts/zip-skill.sh ministries-images image-prompting ~/Downloads
+```
 
 ---
 
@@ -66,6 +78,7 @@ Claude Code 안에서 다음 명령어를 실행하세요.
 ```shell
 /plugin install school-seeders@jljm-skills
 /plugin install school-evaluators@jljm-skills
+/plugin install ministries-images@jljm-skills
 ```
 
 ### 3. 사용해 보기
@@ -97,14 +110,24 @@ skills/
     │       │   └── SKILL.md
     │       └── seed-quiz-from-srt/
     │           └── SKILL.md
-    └── school-evaluators/               # 🎓 School (읽기)
+    ├── school-evaluators/               # 🎓 School (읽기)
+    │   ├── .claude-plugin/
+    │   │   └── plugin.json
+    │   └── skills/
+    │       ├── course-content-lint/
+    │       │   └── SKILL.md
+    │       └── quiz-content-lint/
+    │           └── SKILL.md
+    └── ministries-images/               # ⛪ Ministries (이미지)
         ├── .claude-plugin/
         │   └── plugin.json
         └── skills/
-            ├── course-content-lint/
-            │   └── SKILL.md
-            └── quiz-content-lint/
-                └── SKILL.md
+            └── image-prompting/
+                ├── SKILL.md
+                ├── recipes.md
+                ├── jlj-thumbnails.md
+                ├── openai-gpt-image-2.5-prompting-guide.md
+                └── assets/                  # 로고·설교자 사진 원본 (R2에 동일 파일 공개)
 ```
 
 ---
