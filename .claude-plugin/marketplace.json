@@ -41,7 +41,7 @@
     {
       "name": "ministries-images",
       "source": "./plugins/ministries-images",
-      "description": "Prompting guide for the JLJM admin MCP image tools (generate-image / edit-image on OpenAI GPT Image 2.5): model, quality and size choices, prompt recipes, JLJ brand assets, and the JLJ sermon-thumbnail spec.",
+      "description": "Prompting guide and brand design spec for the JLJM admin MCP image tools (generate-image / edit-image on OpenAI GPT Image 2.6): model, quality, complexity and size choices, upload flow, brand-asset lookup, JLJ sermon thumbnails, event posters, form banners, and hybrid Korean text overlay.",
       "category": "ministries",
       "tags": [
         "ministries",
@@ -51,6 +51,60 @@
         "poster",
         "logo",
         "prompting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ministries-comms",
+      "source": "./plugins/ministries-comms",
+      "description": "Bulk and targeted Korean SMS/LMS/MMS campaign operations for Just Like Jesus Ministries via the JLJM Admin MCP (short URLs, 90B EUC-KR copy checks, recipient disambiguation, KST scheduling, delivery follow-up, and opt-out hygiene).",
+      "category": "ministries",
+      "tags": [
+        "ministries",
+        "sms",
+        "lms",
+        "mms",
+        "aligo",
+        "euc-kr",
+        "short-url",
+        "comms",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ministries-ops",
+      "source": "./plugins/ministries-ops",
+      "description": "Ministry event, mission, and office operations skills for Just Like Jesus Ministries: Hancom-safe print layouts and name tags, overseas mission trip SOP and passport batching, Osanri sanctuary seat allocation with zero-duplicate verification, recurring Zoom prayer attendance, and bank deposit / roster reconciliation.",
+      "category": "ministries",
+      "tags": [
+        "ministries",
+        "operations",
+        "print",
+        "hancom",
+        "mission",
+        "passport",
+        "seating",
+        "zoom",
+        "attendance",
+        "deposits",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ministries-media",
+      "source": "./plugins/ministries-media",
+      "description": "Repeatable media production skills for Just Like Jesus Ministries: OpenOffice-safe 16:9 worship lyrics PPTX decks, 9-language sermon translation and Threads copy, and Zoom School Korean lecture study guides.",
+      "category": "ministries",
+      "tags": [
+        "ministries",
+        "media",
+        "worship",
+        "pptx",
+        "translation",
+        "srt",
+        "threads",
+        "zoom",
+        "summary",
         "mcp"
       ]
     }

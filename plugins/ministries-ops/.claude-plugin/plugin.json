@@ -1,0 +1,9 @@
+{
+  "name": "ministries-ops",
+  "description": "Ministry event, mission, and office operations skills for Just Like Jesus Ministries: Hancom-safe print layouts and name tags, overseas mission trip SOP and passport batching, Osanri sanctuary seat allocation with zero-duplicate verification, recurring Zoom prayer attendance, and bank deposit / roster reconciliation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jay Cho",
+    "email": "jaycho1214@gmail.com"
+  }
+}

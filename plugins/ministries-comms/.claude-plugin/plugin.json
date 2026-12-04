@@ -1,0 +1,9 @@
+{
+  "name": "ministries-comms",
+  "description": "Bulk and targeted Korean SMS/LMS/MMS campaign operations for Just Like Jesus Ministries via the JLJM Admin MCP (short URLs, 90B EUC-KR copy checks, recipient disambiguation, KST scheduling, delivery follow-up, and opt-out hygiene).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jay Cho",
+    "email": "jaycho1214@gmail.com"
+  }
+}

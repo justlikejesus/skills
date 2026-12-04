@@ -1,7 +1,7 @@
 {
   "name": "ministries-images",
-  "description": "Prompting guide for the JLJM admin MCP image tools (generate-image / edit-image on OpenAI GPT Image 2.5): model, quality and size choices, prompt recipes, JLJ brand assets, and the JLJ sermon-thumbnail spec.",
-  "version": "0.1.0",
+  "description": "Prompting guide and brand design spec for the JLJM admin MCP image tools (generate-image / edit-image on OpenAI GPT Image 2.6): model, quality, complexity and size choices, upload flow, brand-asset lookup, JLJ sermon thumbnails, event posters, form banners, and hybrid Korean text overlay.",
+  "version": "0.2.0",
   "author": {
     "name": "Jay Cho",
     "email": "jaycho1214@gmail.com"
